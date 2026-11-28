@@ -1,0 +1,28 @@
+CREATE TABLE usuarios (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    nombre VARCHAR(120) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    rol VARCHAR(30) NOT NULL,
+    PRIMARY KEY (id)
+);
+
+CREATE TABLE ebooks (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    titulo VARCHAR(150) NOT NULL,
+    descripcion TEXT NOT NULL,
+    destino VARCHAR(100) NOT NULL,
+    precio DECIMAL(10, 2) NOT NULL,
+    imagen VARCHAR(255) NOT NULL,
+    PRIMARY KEY (id)
+);
+
+CREATE TABLE contactos (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    nombre_completo VARCHAR(150) NOT NULL,
+    correo VARCHAR(150) NOT NULL,
+    mensaje TEXT NOT NULL,
+    estado VARCHAR(20) NOT NULL DEFAULT 'PENDIENTE',
+    fecha_creacion DATETIME(6) NOT NULL,
+    PRIMARY KEY (id)
+);
