@@ -42,6 +42,7 @@ public class SecurityConfig {
                 .requestMatchers("/swagger-ui/**", "/swagger-ui.html", "/v3/api-docs/**").permitAll()
                 // Login y Registro públicos
                 .requestMatchers("/api/auth/**").permitAll()
+                .requestMatchers("/api/ordenes/**").permitAll()
                 // Consultar catálogo de ebooks es público
                 .requestMatchers(HttpMethod.GET, "/api/ebooks/**").permitAll()
                 // Enviar formulario de contacto es público
